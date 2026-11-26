@@ -31,7 +31,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm **Bahauddin Sheikh Bahar**, a Computer Science and Engineering undergraduate at **United International University (UIU), Bangladesh**.
+I'm **Bahauddin Sheik Bahar**, a Computer Science and Engineering undergraduate at **United International University (UIU), Bangladesh**.
 
 I'm passionate about the intersection of intelligent systems, scientific research, and entrepreneurship. I enjoy moving beyond theoretical ideas to build practical applications, experiment with emerging technologies, and explore solutions to real-world problems.
 
