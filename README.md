@@ -36,7 +36,6 @@ I'm ** Bahauddin Sheikh Bahar**, a Computer Science and Engineering undergraduat
 I'm passionate about the intersection of intelligent systems, scientific research, and entrepreneurship. I enjoy moving beyond theoretical ideas to build practical applications, experiment with emerging technologies, and explore solutions to real-world problems.
 
 - 🔬 Exploring **AI/ML, Deep Learning, and Bioinformatics**
-- 🧬 Researching **protein stability prediction and model generalization**
 - 💻 Building full-stack applications and software products
 - 🚀 Experimenting with technology-driven startup ideas
 - 🚁 Interested in aerial robotics and embedded systems
